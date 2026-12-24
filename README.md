@@ -25,6 +25,24 @@
 |  |  |  | [职场英语](./职场英语) |
 |  |  |  | [应急管理](./应急管理) |
 
+### 计算机及新增课程
+
+| 课程 | 课程 | 课程 |
+| --- | --- | --- |
+| [Python程序设计](./Python%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1) | [习近平新时代中国特色社会主义思想概论](./%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%96%B0%E6%97%B6%E4%BB%A3%E4%B8%AD%E5%9B%BD%E7%89%B9%E8%89%B2%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E6%80%9D%E6%83%B3%E6%A6%82%E8%AE%BA) | [人工智能导论](./%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA) |
+| [操作系统](./%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F) | [数理统计](./%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1) | [毛泽东思想和中国特色社会主义理论体系概论](./%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%80%9D%E6%83%B3%E5%92%8C%E4%B8%AD%E5%9B%BD%E7%89%B9%E8%89%B2%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E7%90%86%E8%AE%BA%E4%BD%93%E7%B3%BB%E6%A6%82%E8%AE%BA) |
+| [管理学通论](./%E7%AE%A1%E7%90%86%E5%AD%A6%E9%80%9A%E8%AE%BA) | [编译原理](./%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86) | [英美文学名篇选读](./%E8%8B%B1%E7%BE%8E%E6%96%87%E5%AD%A6%E5%90%8D%E7%AF%87%E9%80%89%E8%AF%BB) |
+| [计算机组成原理](./%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86) | [计算机网络](./%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C) | [软件工程](./%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B) |
+
+同一学科同时存在历年试卷与习题库时，分别归入「真题」和「题库」；独立复习笔记或学习资料归入「复习资料」。只有一类资料时沿用学科下直接存放文档的方式。试卷作答或非官方参考解答不等同于标准答案。
+
+### 配套全题库刷题APP与Windows程序
+
+[Android 与 Windows 的《HUTB期末复习》、构建说明及下载入口](./配套全题库刷题APP与Windows程序)。两端统一离线题库 8,588 题；原资料答案 6,194 道、非官方参考答案 2,363 道（AI参考 1,968 道、其他非官方参考 395 道），原题待核 31 道。以上均非校方认证。
+
+- [Android APK 下载](https://github.com/kxdyh/hutb/releases/download/hutb-study-20261224-v1.1.1/HUTB_Study_Android.apk)
+- [Windows x64 安装包下载](https://github.com/kxdyh/hutb/releases/download/hutb-study-20261224-v1.1.1/HutbStudy-Setup-1.0.0.exe)
+
 ## 🔎 如何使用
 
 1. 在上方索引中选择课程，进入对应文件夹。

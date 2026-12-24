@@ -1,0 +1,1 @@
+internal static class PublicSourcePolicy { public const string ForkCommit="1e6ff2c7808ff5ee5b3e58aee8086a55e110b52f"; public const int ExpectedBanks=32, ExpectedQuestions=8588, ExpectedPapers=129, ExpectedAutoGrade=4630, ExpectedImages=431; }

@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+  <OutputType>WinExe</OutputType><TargetFramework>net10.0-windows</TargetFramework><UseWPF>true</UseWPF><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><ApplicationIcon>assets\app.ico</ApplicationIcon><AssemblyName>HutbStudyPublic</AssemblyName><PublishSingleFile>true</PublishSingleFile><SelfContained>false</SelfContained><RuntimeIdentifier>win-x64</RuntimeIdentifier><DebugType>none</DebugType><EnableCompressionInSingleFile>false</EnableCompressionInSingleFile>
+  <BanksResource Condition="'$(BanksResource)' == ''">assets\banks.json.gz</BanksResource>
+  <PapersResource Condition="'$(PapersResource)' == ''">assets\papers.json.gz</PapersResource>
+ <ImagesResource Condition="'$(ImagesResource)' == ''">assets\images.zip</ImagesResource></PropertyGroup>
+ <ItemGroup><EmbeddedResource Include="$(BanksResource)" LogicalName="banks.json.gz"/><EmbeddedResource Include="$(PapersResource)" LogicalName="papers.json.gz"/><EmbeddedResource Include="$(ImagesResource)" LogicalName="images.zip"/><Resource Include="assets\icon.png"/></ItemGroup>
+</Project>
