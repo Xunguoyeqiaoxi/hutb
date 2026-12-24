@@ -1,1 +1,6 @@
-"中国文化英语/中国文化概况（部分笔记版）.pdf" filter=lfs diff=lfs merge=lfs -text
+*.pdf binary
+*.doc binary
+*.docx binary
+*.jpg binary
+*.png binary
+"中国文化英语/复习资料/中国文化概况（部分笔记版）.pdf" filter=lfs diff=lfs merge=lfs -text
